@@ -11,3 +11,4 @@ echo "EXIT=$code" >> data/cron.log
 tail -n 400 data/cron.log > data/cron.log.tmp 2>/dev/null && mv data/cron.log.tmp data/cron.log
 tail -n 14 data/cron.log
 exit $code
+# 部署环境（GitHub Actions）会直接运行 collect.py，本脚本用于本地或服务器定时调用。
