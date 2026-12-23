@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 16:20:50 +08:00",
+  "generated_at": "2026-12-23 17:05:46 +08:00",
   "sources": [
     {
       "id": "tem",
@@ -202,8 +202,8 @@
     {
       "id": "catti",
       "name": "CATTI 翻译资格",
-      "ok": false,
-      "error": "HTTPError: HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "count": 18
     },
     {
       "id": "mti",
@@ -214,8 +214,8 @@
     {
       "id": "cpta",
       "name": "中国人事考试网",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "race",
