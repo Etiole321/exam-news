@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 17:02:24 +08:00",
+  "generated_at": "2026-12-23 16:20:50 +08:00",
   "sources": [
     {
       "id": "tem",
@@ -202,8 +202,8 @@
     {
       "id": "catti",
       "name": "CATTI 翻译资格",
-      "ok": true,
-      "count": 18
+      "ok": false,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
     },
     {
       "id": "mti",
@@ -214,17 +214,17 @@
     {
       "id": "cpta",
       "name": "中国人事考试网",
-      "ok": false,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "race",
       "name": "学科竞赛",
       "ok": true,
-      "count": 88
+      "count": 100
     }
   ],
-  "total": 125,
+  "total": 141,
   "items": [
     {
       "id": "https://mp.weixin.qq.com/s/L7J3s30DmyAT3gJFJFPZ1A",
@@ -889,6 +889,22 @@
       "pubDate_rfc": "Sat, 28 Feb 2026 00:00:00 +0800"
     },
     {
+      "id": "http://www.cpta.com.cn/examNotice/2138.html",
+      "title": "2026年度专业技术人员职业资格考试重要事项提示",
+      "url": "http://www.cpta.com.cn/examNotice/2138.html",
+      "date": "2026-02-28",
+      "summary": "",
+      "source_id": "cpta",
+      "source": "中国人事考试网",
+      "site": "http://www.cpta.com.cn",
+      "sub": "中国人事考试网",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sat, 28 Feb 2026 00:00:00 +0800"
+    },
+    {
       "id": "http://www.catl.org.cn/2026-02/15/content_118479009.html",
       "title": "2025年全国口译大赛二号公告",
       "url": "http://www.catl.org.cn/2026-02/15/content_118479009.html",
@@ -923,6 +939,22 @@
       "ug": false,
       "grad": true,
       "pubDate_rfc": "Sat, 07 Feb 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.cpta.com.cn/notice/2128.html",
+      "title": "人力资源社会保障部办公厅关于2026年度专业技术人员职业资格考试工作计划及有关事项的通知",
+      "url": "http://www.cpta.com.cn/notice/2128.html",
+      "date": "2026-02-03",
+      "summary": "",
+      "source_id": "cpta",
+      "source": "中国人事考试网",
+      "site": "http://www.cpta.com.cn",
+      "sub": "中国人事考试网",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 03 Feb 2026 00:00:00 +0800"
     },
     {
       "id": "https://www.catticenter.com/ggl/5936",
@@ -1136,6 +1168,24 @@
       "pubDate_rfc": "Fri, 26 Sep 2025 00:00:00 +0800"
     },
     {
+      "id": "http://www.cpta.com.cn/notice/2054.html",
+      "title": "2025年度翻译专业资格（水平）考试成绩已公布",
+      "url": "http://www.cpta.com.cn/notice/2054.html",
+      "date": "2025-08-19",
+      "summary": "",
+      "source_id": "cpta",
+      "source": "中国人事考试网",
+      "site": "http://www.cpta.com.cn",
+      "sub": "中国人事考试网",
+      "tags": [
+        "成绩"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 19 Aug 2025 00:00:00 +0800"
+    },
+    {
       "id": "https://www.tac-online.org.cn/2025-06/25/content_43153889.html",
       "title": "第三届全国翻译技术大赛报名进行中",
       "url": "https://www.tac-online.org.cn/2025-06/25/content_43153889.html",
@@ -1207,6 +1257,24 @@
       "pubDate_rfc": "Thu, 03 Apr 2025 00:00:00 +0800"
     },
     {
+      "id": "http://www.cpta.com.cn/examNotice/1941.html",
+      "title": "2025年度翻译专业资格（水平）考试报考提醒",
+      "url": "http://www.cpta.com.cn/examNotice/1941.html",
+      "date": "2025-03-21",
+      "summary": "",
+      "source_id": "cpta",
+      "source": "中国人事考试网",
+      "site": "http://www.cpta.com.cn",
+      "sub": "中国人事考试网",
+      "tags": [
+        "报名"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 21 Mar 2025 00:00:00 +0800"
+    },
+    {
       "id": "http://geti.shisu.edu.cn/f0/4e/c13646a192590/page.htm",
       "title": "全国翻译专业学位研究生教育指导委员会2025年工作会议暨全国翻译专业学位研究生教育2025年年会 （一号通知）",
       "url": "http://geti.shisu.edu.cn/f0/4e/c13646a192590/page.htm",
@@ -1221,6 +1289,25 @@
       "ug": false,
       "grad": true,
       "pubDate_rfc": "Thu, 27 Feb 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5672",
+      "title": "2024年编译大赛成绩查询通知",
+      "url": "http://www.catticenter.com/bianyisszx/5672",
+      "date": "2025-01-16",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "成绩",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 16 Jan 2025 00:00:00 +0800"
     },
     {
       "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=116",
@@ -1366,6 +1453,24 @@
       "ug": true,
       "grad": true,
       "pubDate_rfc": "Thu, 14 Nov 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5628",
+      "title": "关于举办2024年第二届编译大赛的通知",
+      "url": "http://www.catticenter.com/bianyisszx/5628",
+      "date": "2024-10-14",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 14 Oct 2024 00:00:00 +0800"
     },
     {
       "id": "https://www.tac-online.org.cn/2024-09/29/content_42930366.html",
@@ -1533,6 +1638,43 @@
       "pubDate_rfc": "Thu, 28 Mar 2024 00:00:00 +0800"
     },
     {
+      "id": "http://www.catticenter.com/bianyisszx/5336",
+      "title": "2023年编译大赛纸质版证书申领说明",
+      "url": "http://www.catticenter.com/bianyisszx/5336",
+      "date": "2024-03-01",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "证书",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 01 Mar 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5330",
+      "title": "2023编译大赛优秀指导教师奖通知",
+      "url": "http://www.catticenter.com/bianyisszx/5330",
+      "date": "2024-02-26",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 26 Feb 2024 00:00:00 +0800"
+    },
+    {
       "id": "https://www.tac-online.org.cn/2024-01/15/content_42933345.html",
       "title": "第三十六届韩素音国际翻译大赛竞赛规则",
       "url": "https://www.tac-online.org.cn/2024-01/15/content_42933345.html",
@@ -1588,6 +1730,63 @@
       "pubDate_rfc": "Mon, 15 Jan 2024 00:00:00 +0800"
     },
     {
+      "id": "http://www.catticenter.com/bianyisszx/5271",
+      "title": "申请2023年编译大赛优秀指导教师奖证书通知",
+      "url": "http://www.catticenter.com/bianyisszx/5271",
+      "date": "2024-01-15",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "证书",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 15 Jan 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5270",
+      "title": "2023年编译大赛获奖证书及参赛证明查询通知",
+      "url": "http://www.catticenter.com/bianyisszx/5270",
+      "date": "2024-01-15",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "证书",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 15 Jan 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5269",
+      "title": "2023年编译大赛成绩查询通知",
+      "url": "http://www.catticenter.com/bianyisszx/5269",
+      "date": "2024-01-15",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "成绩",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 15 Jan 2024 00:00:00 +0800"
+    },
+    {
       "id": "http://www.catl.org.cn/2024-01/12/content_116936710.html",
       "title": "第三十六届韩素音国际翻译大赛报名进行中",
       "url": "http://www.catl.org.cn/2024-01/12/content_116936710.html",
@@ -1605,6 +1804,24 @@
       "ug": true,
       "grad": true,
       "pubDate_rfc": "Fri, 12 Jan 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5177",
+      "title": "2023编译大赛比赛通知",
+      "url": "http://www.catticenter.com/bianyisszx/5177",
+      "date": "2023-12-12",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 12 Dec 2023 00:00:00 +0800"
     },
     {
       "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=79",
@@ -1643,6 +1860,25 @@
       "pubDate_rfc": "Sun, 26 Nov 2023 00:00:00 +0800"
     },
     {
+      "id": "http://www.catticenter.com/bianyisszx/5117",
+      "title": "2023年编译大赛证书（样本）",
+      "url": "http://www.catticenter.com/bianyisszx/5117",
+      "date": "2023-11-20",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "证书",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 20 Nov 2023 00:00:00 +0800"
+    },
+    {
       "id": "https://www.tac-online.org.cn/2023-11/14/content_42933338.html",
       "title": "第三十五届韩素音国际翻译大赛参考译文",
       "url": "https://www.tac-online.org.cn/2023-11/14/content_42933338.html",
@@ -1678,6 +1914,43 @@
       "ug": true,
       "grad": false,
       "pubDate_rfc": "Mon, 13 Nov 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5090",
+      "title": "解读翻译与编译的区别",
+      "url": "http://www.catticenter.com/bianyisszx/5090",
+      "date": "2023-11-01",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 01 Nov 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5089",
+      "title": "一文读懂编译和翻译的区别|2023年编译大赛已启动报名！",
+      "url": "http://www.catticenter.com/bianyisszx/5089",
+      "date": "2023-11-01",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "报名",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 01 Nov 2023 00:00:00 +0800"
     },
     {
       "id": "https://www.tac-online.org.cn/2023-10/24/content_42923062.html",
@@ -1732,6 +2005,24 @@
       "ug": true,
       "grad": true,
       "pubDate_rfc": "Tue, 17 Oct 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catticenter.com/bianyisszx/5072",
+      "title": "关于举办2023年编译大赛的通知",
+      "url": "http://www.catticenter.com/bianyisszx/5072",
+      "date": "2023-10-10",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catticenter.com",
+      "sub": "全国编译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 10 Oct 2023 00:00:00 +0800"
     },
     {
       "id": "https://www.tac-online.org.cn/2023-09/28/content_42925130.html",
