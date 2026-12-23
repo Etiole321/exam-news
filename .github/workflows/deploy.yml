@@ -1,0 +1,72 @@
+name: 采集并部署资讯页
+
+# 触发方式：
+#   1) 每天 UTC 00:30（北京时间 08:30）定时采集并重新部署；
+#   2) 手动在 Actions 页面点 Run workflow；
+#   3) 推送到 main 且改动 exam-news/ 下的文件时触发（用于改页面后的重新部署）。
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'exam-news/**'
+
+permissions:
+  contents: write      # 回写采集数据到仓库
+  pages: write         # 发布到 GitHub Pages
+  id-token: write      # OIDC，供 deploy-pages 使用
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 运行采集脚本
+        working-directory: exam-news
+        run: python3 collect.py
+
+      - name: 回写数据到仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p exam-news/data
+          git add -A exam-news/data
+          if git diff --cached --quiet; then
+            echo "数据无变化，跳过提交"
+          else
+            git commit -m "chore(data): 更新采集数据 $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            git push
+          fi
+
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+
+      - name: 打包静态站点
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: exam-news
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 部署到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
