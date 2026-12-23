@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>英语专业考试与竞赛资讯聚合</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1c2430; --ink-2:#5b6675; --ink-3:#8a94a3;
+    --line:#e3e7ec; --accent:#24506e; --accent-soft:#e8eff5;
+    --tem-bg:#e8eff5; --tem-ink:#24506e;
+    --catti-bg:#e6f2ee; --catti-ink:#1f5d4e;
+    --mti-bg:#efeaf7; --mti-ink:#4a3778;
+    --cpta-bg:#f7efe2; --cpta-ink:#7a5218;
+    --race-bg:#fbe9e4; --race-ink:#8c3b24;
+    --ug-bg:#e7f0fa; --ug-ink:#255b86;
+    --grad-bg:#f1eaf8; --grad-ink:#5c3a80;
+    --both-bg:#eef1f4; --both-ink:#4f5c6b;
+    --tag-bg:#f1f3f5; --tag-ink:#5b6675;
+    --radius:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#11151b; --card:#191f27; --ink:#e6ebf2; --ink-2:#9aa6b5; --ink-3:#6f7b8a;
+      --line:#2a323d; --accent:#8fb8d8; --accent-soft:#1d2a36;
+      --tem-bg:#1d2a36; --tem-ink:#9cc3e0;
+      --catti-bg:#172a25; --catti-ink:#86cbb6;
+      --mti-bg:#241d33; --mti-ink:#c0aae8;
+      --cpta-bg:#2e2415; --cpta-ink:#d6b37a;
+      --race-bg:#33201b; --race-ink:#e0a48f;
+      --ug-bg:#16293a; --ug-ink:#93bfe0;
+      --grad-bg:#251b33; --grad-ink:#c3a9e4;
+      --both-bg:#232a34; --both-ink:#a9b4c2;
+      --tag-bg:#232a34; --tag-ink:#a8b3c1;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    font-size:15px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px; margin:0 auto; padding:36px 20px 56px}
+  header h1{font-size:24px; font-weight:600; margin:0 0 6px; letter-spacing:.5px}
+  header .sub{color:var(--ink-2); font-size:14px; margin:0 0 14px}
+  .meta{display:flex; flex-wrap:wrap; align-items:center; gap:10px; font-size:12.5px; color:var(--ink-3); margin-bottom:22px}
+  .meta a{color:var(--accent); text-decoration:none}
+  .meta a:hover{text-decoration:underline}
+  .src-state{display:inline-flex; align-items:center; gap:5px}
+  .dot{width:7px; height:7px; border-radius:50%; background:#3a9a72; display:inline-block}
+  .dot.fail{background:#c0503f}
+  .controls{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px; margin-bottom:20px}
+  .search{width:100%; padding:11px 14px; font-size:15px; color:var(--ink); background:var(--bg);
+    border:1px solid var(--line); border-radius:8px; outline:none}
+  .search:focus{border-color:var(--accent)}
+  .search::placeholder{color:var(--ink-3)}
+  .chip-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+  .chip{border:1px solid var(--line); background:transparent; color:var(--ink-2); font-size:13px;
+    padding:4px 12px; border-radius:999px; cursor:pointer; font-family:inherit}
+  .chip:hover{border-color:var(--accent); color:var(--accent)}
+  .chip.on{background:var(--accent); border-color:var(--accent); color:#fff}
+  .count{font-size:12.5px; color:var(--ink-3); margin:0 0 10px 2px}
+  .card{display:flex; gap:16px; background:var(--card); border:1px solid var(--line);
+    border-radius:var(--radius); padding:16px 18px; margin-bottom:10px; transition:border-color .15s}
+  .card:hover{border-color:var(--accent)}
+  .date{flex:0 0 78px; font-variant-numeric:tabular-nums; font-size:13px; color:var(--ink-3); padding-top:2px}
+  .body{min-width:0; flex:1}
+  .top{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:6px}
+  .badge{font-size:12px; padding:2px 9px; border-radius:5px; font-weight:500; white-space:nowrap}
+  .src-tem{background:var(--tem-bg); color:var(--tem-ink)}
+  .src-catti{background:var(--catti-bg); color:var(--catti-ink)}
+  .src-mti{background:var(--mti-bg); color:var(--mti-ink)}
+  .src-cpta{background:var(--cpta-bg); color:var(--cpta-ink)}
+  .src-race{background:var(--race-bg); color:var(--race-ink)}
+  .aud{font-size:12px; padding:2px 8px; border-radius:5px; font-weight:500; white-space:nowrap}
+  .aud-ug{background:var(--ug-bg); color:var(--ug-ink)}
+  .aud-grad{background:var(--grad-bg); color:var(--grad-ink)}
+  .aud-both, .aud-open{background:var(--both-bg); color:var(--both-ink)}
+  .aud-unknown{background:transparent; color:var(--ink-3); border:1px dashed var(--line)}
+  .entries{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:20px}
+  .entry{display:block; background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent);
+    border-radius:var(--radius); padding:12px 14px; text-decoration:none; color:var(--ink)}
+  .entry:hover{border-color:var(--accent)}
+  .entry .en{font-size:14px; font-weight:500; display:block; margin-bottom:3px}
+  .entry .en::after{content:" ↗"; color:var(--ink-3); font-size:12px}
+  .entry .eo{font-size:12px; color:var(--ink-3); display:block; line-height:1.5}
+  .entries-title{font-size:13px; color:var(--ink-2); margin:0 0 8px 2px} 
+  .title{font-size:16px; font-weight:500; color:var(--ink); text-decoration:none; display:block}
+  .title:hover{color:var(--accent); text-decoration:underline}
+  .summary{font-size:13.5px; color:var(--ink-2); margin-top:6px}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
+  .tag{font-size:12px; background:var(--tag-bg); color:var(--tag-ink); padding:1px 8px; border-radius:4px}
+  .origin{font-size:12px; color:var(--ink-3); margin-top:8px}
+  .origin a{color:var(--ink-3); text-decoration:none; word-break:break-all}
+  .origin a:hover{color:var(--accent)}
+  .empty{text-align:center; color:var(--ink-3); padding:48px 16px; background:var(--card);
+    border:1px dashed var(--line); border-radius:var(--radius)}
+  footer{margin-top:28px; padding-top:16px; border-top:1px solid var(--line); font-size:12.5px; color:var(--ink-3); line-height:1.8}
+  footer strong{color:var(--ink-2); font-weight:500}
+  @media (max-width:600px){
+    .wrap{padding:24px 14px 40px}
+    header h1{font-size:20px}
+    .card{flex-direction:column; gap:6px; padding:14px}
+    .date{flex:none; padding-top:0}
+    .entries{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>英语专业考试与竞赛资讯聚合</h1>
+    <p class="sub">专四专八（TEM）· 翻译资格（CATTI）· 翻译硕士（MTI）教指委 · 英语学科竞赛（含译后编辑 MTPE、编译大赛、翻译技术大赛），仅收录官方公开页面；按面向本科生 / 研究生区分</p>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <p class="entries-title">官方报名入口（外链，跳转官方站点）</p>
+  <div class="entries" id="entries"></div>
+  <p class="entries-title">竞赛官方入口（外链，跳转官方站点）</p>
+  <div class="entries" id="race-entries"></div>
+  <p class="entries-title">译后编辑（MTPE）学习与培训资源（外链，跳转原页面）</p>
+  <div class="entries" id="study-entries"></div>
+
+  <section class="controls">
+    <input class="search" id="search" type="search" placeholder="搜索标题或关键词，例如：译后编辑、编译大赛、韩素音、报名、成绩……" autocomplete="off">
+    <div class="chip-row" id="src-chips"></div>
+    <div class="chip-row" id="aud-chips"></div>
+    <div class="chip-row" id="tag-chips"></div>
+    <div class="chip-row" id="time-chips"></div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <main id="list"></main>
+
+  <footer>
+    <strong>信息说明：</strong>本页仅聚合官方公开页面的标题、日期、摘要与原文链接，不转载全文；报名时间、考试日期等关键信息请点击原文链接核对，并以官方最新公告为准。<br>
+    <strong>适用对象标注：</strong>「本科」面向本科生 · 「研究生」面向研究生 · 「本硕」本科生与硕士研究生均可 · 「不限学历」不限学历身份（在校生与社会人员均可报名）· 「待确认」标题摘要未明确。标注先按标题关键词判定，未写明时按主办方公开的报考或参赛对象范围（TEM 专四专八为英语专业本科生；CATTI 二、三级不限学历；MTI 教指委面向翻译专业学位研究生；韩素音 18—45 周岁；全国口译大赛、外教社杯跨文化大赛、外研社·国才杯面向本科及硕士；全国翻译技术大赛、全国机器翻译与译后编辑大赛不限身份；全国编译大赛设大学组与社会公共组，在校生与社会人员分列组别）。个别考点允许符合条件的研究生报考专八，具体以当年报考须知为准。<br>
+    <strong>数据来源：</strong><a href="http://tem.fltonline.cn/?cat=113" target="_blank" rel="noopener">TEM 专四专八官网</a> ·
+    <a href="https://www.catticenter.com/ggl" target="_blank" rel="noopener">CATTI 全国翻译人才评价网</a> ·
+    <a href="http://geti.shisu.edu.cn/13646/list.htm" target="_blank" rel="noopener">全国翻译专业学位研究生教育指导委员会</a> ·
+    <a href="http://www.cpta.com.cn/notice.html" target="_blank" rel="noopener">中国人事考试网通知公告</a>（仅筛选外语/翻译及考试安排类） ·
+    <a href="https://www.tac-online.org.cn/node_1015773.html" target="_blank" rel="noopener">中国翻译协会赛事栏目</a>（韩素音国际翻译大赛 / 全国翻译技术大赛 / 全国口译大赛） ·
+    <a href="http://www.catl.org.cn/node_9003302.html" target="_blank" rel="noopener">中国翻译研究院</a>（仅筛选赛事类动态） ·
+    <a href="https://ict.sflep.com/index.php?m=content&amp;c=index&amp;a=lists&amp;catid=15" target="_blank" rel="noopener">外教社跨文化能力测试中心</a> ·
+    <a href="https://www.tmxmall.com/competition/penews" target="_blank" rel="noopener">全国机器翻译与译后编辑大赛 · 大赛资讯</a> ·
+    <a href="http://www.catticenter.com/bianyisszx" target="_blank" rel="noopener">全国编译大赛 · 赛事资讯</a>（官网更新至 2024 年，最新报名以公众号「外语赛事中心」为准）<br>
+    <strong>订阅：</strong><a href="data/feed.xml">RSS（data/feed.xml）</a>　·　<strong>数据：</strong><a href="data/news.json">JSON（data/news.json）</a>
+  </footer>
+</div>
+
+<script src="data/news.js"></script>
+<script>
+(function(){
+  var data = window.EXAM_NEWS;
+  var listEl = document.getElementById('list');
+  var metaEl = document.getElementById('meta');
+  var countEl = document.getElementById('count');
+  var searchEl = document.getElementById('search');
+  var srcChips = document.getElementById('src-chips');
+  var audChips = document.getElementById('aud-chips');
+  var tagChips = document.getElementById('tag-chips');
+  var timeChips = document.getElementById('time-chips');
+  var entriesEl = document.getElementById('entries');
+  var raceEntriesEl = document.getElementById('race-entries');
+  var studyEntriesEl = document.getElementById('study-entries');
+
+  if (!data || !Array.isArray(data.items)) {
+    metaEl.innerHTML = '<span>尚未采集数据</span>';
+    listEl.innerHTML = '<div class="empty">未找到 data/news.js，请先在项目目录运行 <code>python3 collect.py</code> 生成数据。</div>';
+    countEl.textContent = '';
+    return;
+  }
+
+  var state = { q: '', src: 'all', aud: 'all', tag: 'all', range: '12m' };
+  var SOURCE_LABEL = { tem: 'TEM 专四专八', catti: 'CATTI 翻译资格', mti: 'MTI 翻译教指委', cpta: '中国人事考试网', race: '学科竞赛' };
+  var TAG_ORDER = ['报名', '考试时间', '成绩', '证书', '招生调剂', '翻译技术', '竞赛'];
+  var AUD_CLASS = { '本科': 'aud-ug', '研究生': 'aud-grad', '本硕': 'aud-both', '不限学历': 'aud-open', '待确认': 'aud-unknown' };
+  var AUD_OPTIONS = [
+    { key: 'all', label: '全部对象' },
+    { key: 'ug', label: '面向本科生' },
+    { key: 'grad', label: '面向研究生' },
+    { key: 'unknown', label: '对象未标注' }
+  ];
+  var baseDate = new Date((data.generated_at || '').slice(0, 10) + 'T00:00:00');
+  if (isNaN(baseDate.getTime())) baseDate = new Date();
+  var cutoff = new Date(baseDate.getTime() - 365 * 86400000).toISOString().slice(0, 10);
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c];
+    });
+  }
+
+  function entryHtml(en){
+    return '<a class="entry" href="' + esc(en.url) + '" target="_blank" rel="noopener">' +
+      '<span class="en">' + esc(en.name) + '</span>' +
+      '<span class="eo">' + esc(en.note || '') + '</span>' +
+    '</a>';
+  }
+
+  function renderEntries(){
+    if (entriesEl) entriesEl.innerHTML = (data.entries || []).map(entryHtml).join('');
+    if (raceEntriesEl) raceEntriesEl.innerHTML = (data.race_entries || []).map(entryHtml).join('');
+    if (studyEntriesEl) studyEntriesEl.innerHTML = (data.study_entries || []).map(entryHtml).join('');
+  }
+
+  function renderMeta(){
+    var parts = [];
+    parts.push('<span>最近采集：' + esc(data.generated_at || '未知') + '</span>');
+    parts.push('<span>共 ' + (data.total || data.items.length) + ' 条</span>');
+    (data.status || []).forEach(function(s){
+      parts.push('<span class="src-state"><span class="dot' + (s.ok ? '' : ' fail') + '"></span>' +
+        esc(s.name) + (s.ok ? '（' + s.count + ' 条）' : '（采集失败，已保留历史）') + '</span>');
+    });
+    parts.push('<a href="data/feed.xml">RSS 订阅</a>');
+    metaEl.innerHTML = parts.join('<span>·</span>');
+  }
+
+  function renderChips(){
+    var srcHtml = '<button class="chip' + (state.src === 'all' ? ' on' : '') + '" data-src="all">全部来源</button>';
+    (data.sources || []).forEach(function(s){
+      srcHtml += '<button class="chip' + (state.src === s.id ? ' on' : '') + '" data-src="' + esc(s.id) + '">' + esc(s.name) + '</button>';
+    });
+    srcChips.innerHTML = srcHtml;
+
+    var tagHtml = '<button class="chip' + (state.tag === 'all' ? ' on' : '') + '" data-tag="all">全部类型</button>';
+    TAG_ORDER.forEach(function(t){
+      tagHtml += '<button class="chip' + (state.tag === t ? ' on' : '') + '" data-tag="' + esc(t) + '">' + esc(t) + '</button>';
+    });
+    var audHtml = '';
+    AUD_OPTIONS.forEach(function(o){
+      audHtml += '<button class="chip' + (state.aud === o.key ? ' on' : '') + '" data-aud="' + o.key + '">' + o.label + '</button>';
+    });
+    audChips.innerHTML = audHtml;
+
+    tagChips.innerHTML = tagHtml;
+
+    timeChips.innerHTML =
+      '<button class="chip' + (state.range === '12m' ? ' on' : '') + '" data-range="12m">近 12 个月</button>' +
+      '<button class="chip' + (state.range === 'all' ? ' on' : '') + '" data-range="all">全部时间</button>';
+  }
+
+  function filtered(){
+    var q = state.q.trim().toLowerCase();
+    return data.items.filter(function(it){
+      if (state.src !== 'all' && it.source_id !== state.src) return false;
+      if (state.aud === 'ug' && !it.ug) return false;
+      if (state.aud === 'grad' && !it.grad) return false;
+      if (state.aud === 'unknown' && it.audience !== '待确认') return false;
+      if (state.tag !== 'all' && (it.tags || []).indexOf(state.tag) === -1) return false;
+      if (state.range === '12m' && (!it.date || it.date < cutoff)) return false;
+      if (!q) return true;
+      var hay = (it.title + ' ' + (it.summary || '') + ' ' + (it.sub || '') + ' ' + (it.audience || '') + ' ' + (it.tags || []).join(' ')).toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+  }
+
+  function highlight(text, q){
+    var safe = esc(text);
+    if (!q) return safe;
+    var pattern = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    try { return safe.replace(new RegExp(pattern, 'gi'), function(m){ return '<mark>' + m + '</mark>'; }); }
+    catch(e){ return safe; }
+  }
+
+  function renderList(){
+    var items = filtered();
+    countEl.textContent = '当前显示 ' + items.length + ' 条 / 共 ' + data.items.length + ' 条';
+    if (!items.length){
+      listEl.innerHTML = '<div class="empty">没有匹配的资讯，试试更换关键词或筛选条件。</div>';
+      return;
+    }
+    listEl.innerHTML = items.map(function(it){
+      var tags = (it.tags || []).map(function(t){ return '<span class="tag">' + esc(t) + '</span>'; }).join('');
+      return '<article class="card">' +
+        '<div class="date">' + esc(it.date || '日期未知') + '</div>' +
+        '<div class="body">' +
+          '<div class="top"><span class="badge src-' + esc(it.source_id) + '">' + esc(it.sub || SOURCE_LABEL[it.source_id] || it.source) + '</span>' +
+            '<span class="aud ' + esc(AUD_CLASS[it.audience] || 'aud-unknown') + '">' + esc(it.audience || '待确认') + '</span>' + tags + '</div>' +
+          '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + highlight(it.title, state.q.trim()) + '</a>' +
+          (it.summary ? '<div class="summary">' + highlight(it.summary, state.q.trim()) + '</div>' : '') +
+          '<div class="origin">原文：<a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.url) + '</a></div>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  srcChips.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-src]');
+    if (!btn) return;
+    state.src = btn.getAttribute('data-src');
+    renderChips(); renderList();
+  });
+  audChips.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-aud]');
+    if (!btn) return;
+    state.aud = btn.getAttribute('data-aud');
+    renderChips(); renderList();
+  });
+  tagChips.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-tag]');
+    if (!btn) return;
+    state.tag = btn.getAttribute('data-tag');
+    renderChips(); renderList();
+  });
+  timeChips.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-range]');
+    if (!btn) return;
+    state.range = btn.getAttribute('data-range');
+    renderChips(); renderList();
+  });
+  var timer;
+  searchEl.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(function(){ state.q = searchEl.value; renderList(); }, 120);
+  });
+
+  renderEntries(); renderMeta(); renderChips(); renderList();
+})();
+</script>
+</body>
+</html>
