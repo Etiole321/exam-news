@@ -1,0 +1,35 @@
+{
+  "last_run": "2026-12-23 17:02:24 +08:00",
+  "status": [
+    {
+      "id": "tem",
+      "name": "TEM 专四专八",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "id": "catti",
+      "name": "CATTI 翻译资格",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "id": "mti",
+      "name": "MTI 翻译教指委",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "id": "cpta",
+      "name": "中国人事考试网",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
+    },
+    {
+      "id": "race",
+      "name": "学科竞赛",
+      "ok": true,
+      "count": 88
+    }
+  ]
+}

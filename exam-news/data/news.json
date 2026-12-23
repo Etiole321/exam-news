@@ -1,0 +1,2485 @@
+{
+  "generated_at": "2026-12-23 17:02:24 +08:00",
+  "sources": [
+    {
+      "id": "tem",
+      "name": "TEM 专四专八",
+      "url": "http://tem.fltonline.cn/?cat=113&feed=rss2",
+      "site": "http://tem.fltonline.cn",
+      "type": "rss"
+    },
+    {
+      "id": "catti",
+      "name": "CATTI 翻译资格",
+      "url": "https://www.catticenter.com/ggl",
+      "site": "https://www.catticenter.com",
+      "type": "catti_html"
+    },
+    {
+      "id": "mti",
+      "name": "MTI 翻译教指委",
+      "url": "http://geti.shisu.edu.cn/13646/list.htm",
+      "site": "http://geti.shisu.edu.cn",
+      "type": "mti_html"
+    },
+    {
+      "id": "cpta",
+      "name": "中国人事考试网",
+      "url": "http://www.cpta.com.cn/notice.html",
+      "site": "http://www.cpta.com.cn",
+      "type": "cpta_html",
+      "pages": [
+        "http://www.cpta.com.cn/notice.html",
+        "http://www.cpta.com.cn/notice_2.html",
+        "http://www.cpta.com.cn/notice_3.html",
+        "http://www.cpta.com.cn/notice_4.html"
+      ]
+    },
+    {
+      "id": "race",
+      "name": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "type": "tac_html",
+      "url": "https://www.tac-online.org.cn/node_1015773.html",
+      "pages": [
+        {
+          "label": "韩素音国际翻译大赛",
+          "type": "tac_html",
+          "limit": 24,
+          "url": "https://www.tac-online.org.cn/node_1015773.html"
+        },
+        {
+          "label": "全国翻译技术大赛",
+          "type": "tac_html",
+          "url": "https://www.tac-online.org.cn/node_1015774.html"
+        },
+        {
+          "label": "全国口译大赛",
+          "type": "tac_html",
+          "limit": 12,
+          "url": "https://www.tac-online.org.cn/node_1015772.html"
+        },
+        {
+          "label": "中国翻译研究院",
+          "type": "catl_html",
+          "site": "http://www.catl.org.cn",
+          "url": "http://www.catl.org.cn/node_9003302.html"
+        },
+        {
+          "label": "中国翻译研究院",
+          "type": "catl_html",
+          "site": "http://www.catl.org.cn",
+          "url": "http://www.catl.org.cn/node_9003302_2.html"
+        },
+        {
+          "label": "中国翻译研究院",
+          "type": "catl_html",
+          "site": "http://www.catl.org.cn",
+          "url": "http://www.catl.org.cn/node_9003302_3.html"
+        },
+        {
+          "label": "中国翻译研究院",
+          "type": "catl_html",
+          "site": "http://www.catl.org.cn",
+          "url": "http://www.catl.org.cn/node_9003302_4.html"
+        },
+        {
+          "label": "中国翻译研究院",
+          "type": "catl_html",
+          "site": "http://www.catl.org.cn",
+          "url": "http://www.catl.org.cn/node_9003302_5.html"
+        },
+        {
+          "label": "外教社杯跨文化能力大赛",
+          "type": "ict_html",
+          "limit": 12,
+          "site": "https://ict.sflep.com",
+          "url": "https://ict.sflep.com/index.php?m=content&c=index&a=lists&catid=15"
+        },
+        {
+          "label": "全国机器翻译与译后编辑大赛",
+          "type": "tmx_html",
+          "site": "https://www.tmxmall.com",
+          "url": "https://www.tmxmall.com/competition/penews"
+        },
+        {
+          "label": "全国编译大赛",
+          "type": "catti_html",
+          "site": "http://www.catticenter.com",
+          "url": "http://www.catticenter.com/bianyisszx"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "name": "中国人事考试网 · 网上报名",
+      "note": "CATTI 等职业资格考试统一报名入口",
+      "url": "http://zg.cpta.com.cn/examfront/login/initLogin.htm"
+    },
+    {
+      "name": "CATTI 全国翻译人才评价网",
+      "note": "考试公告、报名与成绩查询",
+      "url": "https://www.catticenter.com"
+    },
+    {
+      "name": "TEM 专四专八官网",
+      "note": "考试通知与考点院校报名安排",
+      "url": "http://tem.fltonline.cn"
+    }
+  ],
+  "race_entries": [
+    {
+      "name": "外研社·国才杯「理解当代中国」大赛",
+      "note": "面向全日制本科生和硕士研究生；英语组设国际传播综合能力、笔译、短视频、四新专项，2026 年赛期 4—12 月",
+      "url": "https://ucc.fltrp.com"
+    },
+    {
+      "name": "韩素音国际翻译大赛报名平台",
+      "note": "18—45 周岁可报名，不限学历；第 38 届译文提交已于 4 月 30 日截止",
+      "url": "http://service.catl.org.cn/hsy/user/list"
+    },
+    {
+      "name": "全国翻译技术大赛平台",
+      "note": "对翻译技术感兴趣的个人和团队均可报名；2026 年第四届设译后编辑能力（决赛含轻度、深度译后编辑）、智能体和技能（Skills）创新设计、翻译技术教学三条赛道",
+      "url": "https://www.tmxmall.com/contest"
+    },
+    {
+      "name": "百度翻译 · 翻译技术大赛专区",
+      "note": "页面现为第三届（2025）信息：译后编辑能力（决赛含轻度、深度译后编辑）、提示词和智能体设计、翻译技术教学、机器翻译引擎四条赛道；引擎赛道面向研发单位与团队",
+      "url": "https://fanyi.baidu.com/competition#/home"
+    },
+    {
+      "name": "全国机器翻译与译后编辑大赛",
+      "note": "不限学历、年龄、专业；第九届（2026）设英、德、日、法四个赛道，初赛外译中、决赛中译外，平台为 YiCAT",
+      "url": "https://www.tmxmall.com/competition"
+    },
+    {
+      "name": "全国编译大赛（CATTI 中心）",
+      "note": "英语分大学组 A/B/C 与社会公共组；2025 年赛事报名 11 月 26 日—12 月 26 日、比赛 12 月 27—30 日，最新报名经公众号「外语赛事中心」",
+      "url": "http://www.catticenter.com/bianyi"
+    },
+    {
+      "name": "外教社杯跨文化能力大赛",
+      "note": "全日制在读本科生、研究生均可（3 人团队）；含大赛资讯、国赛与省赛章程",
+      "url": "https://ict.sflep.com"
+    },
+    {
+      "name": "全国大学生英语竞赛（NECCS）",
+      "note": "大英赛官网，报名与成绩查询入口（页面为前端渲染）",
+      "url": "http://www.chinaneccs.cn"
+    },
+    {
+      "name": "“21世纪杯”全国英语演讲比赛",
+      "note": "中国日报社主办，含大学组、青年组、国际组入口",
+      "url": "https://contest.i21st.cn"
+    }
+  ],
+  "study_entries": [
+    {
+      "name": "全国编译大赛样题及参考译文",
+      "note": "官方赛事介绍栏目：中英 / 中日 / 中韩 / 中俄四语种样题与 2023、2024 年赛事通知",
+      "url": "http://www.catticenter.com/bianyissjs"
+    },
+    {
+      "name": "试译宝｜翻译备课：译后编辑 MTPE 课程的内容设计与相关工具",
+      "note": "微信公众号「试译宝」文章，介绍 MTPE 课程内容设计与常用工具",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MzM5NTk3Mw==&mid=2247532457&idx=1&sn=1881514742cfb0c9fce84bab08bdd338&chksm=ea32b9f7f32554757993c04634c199e88f27d52bac2420e6a50d33146f0b4a93c27267ec73fa&scene=27"
+    },
+    {
+      "name": "51找翻译（语言服务平台）",
+      "note": "南京微语人信息科技有限公司旗下平台，提供翻译招聘与 CAT、译后编辑等实训信息",
+      "url": "http://www.51tra.com"
+    }
+  ],
+  "status": [
+    {
+      "id": "tem",
+      "name": "TEM 专四专八",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "id": "catti",
+      "name": "CATTI 翻译资格",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "id": "mti",
+      "name": "MTI 翻译教指委",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "id": "cpta",
+      "name": "中国人事考试网",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
+    },
+    {
+      "id": "race",
+      "name": "学科竞赛",
+      "ok": true,
+      "count": 88
+    }
+  ],
+  "total": 125,
+  "items": [
+    {
+      "id": "https://mp.weixin.qq.com/s/L7J3s30DmyAT3gJFJFPZ1A",
+      "title": "颁奖典礼议程与直播预告 | 第九届全国机器翻译译后编辑大赛",
+      "url": "https://mp.weixin.qq.com/s/L7J3s30DmyAT3gJFJFPZ1A",
+      "date": "2026-12-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 11 Dec 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/DkVPOpP7HbWmN6ofdVLoFg",
+      "title": "获奖结果公布 | 第九届全国机器翻译译后编辑大赛",
+      "url": "https://mp.weixin.qq.com/s/DkVPOpP7HbWmN6ofdVLoFg",
+      "date": "2026-11-20",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 20 Nov 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/erU-cBAB1qdkGsdcdDJ8fA",
+      "title": "初决赛参考译文公布 | 第九届全国机器翻译译后编辑大赛",
+      "url": "https://mp.weixin.qq.com/s/erU-cBAB1qdkGsdcdDJ8fA",
+      "date": "2026-11-19",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 19 Nov 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75543",
+      "title": "【考试通知】关于2027年度高等学校英语专业四、八级考试（TEM）报名工作的通知",
+      "url": "http://tem.fltonline.cn/?p=75543",
+      "date": "2026-11-17",
+      "summary": "2027年度英语专业八级考试（TEM8）定于2027年3月20日（星期六）举行，2027年度英语专业四级考试（TEM4）定于2027年6月13日（星期日）举行。",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "报名",
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Tue, 17 Nov 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2026-11/16/content_118775976.html",
+      "title": "第三十八届韩素音国际翻译大赛颁奖仪式在京举行",
+      "url": "http://www.catl.org.cn/2026-11/16/content_118775976.html",
+      "date": "2026-11-16",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 16 Nov 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/TW0C2I9EUNqYJT6pg7PP0Q",
+      "title": "晋级名单及决赛安排 | 第九届全国机器翻译译后编辑大赛",
+      "url": "https://mp.weixin.qq.com/s/TW0C2I9EUNqYJT6pg7PP0Q",
+      "date": "2026-10-30",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 30 Oct 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/6039",
+      "title": "2026年翻译资格考试（境外考区）证书领取通知",
+      "url": "https://www.catticenter.com/ggl/6039",
+      "date": "2026-10-27",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "证书"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 27 Oct 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/6038",
+      "title": "关于发布翻译博士、硕士专业学位研究生申请学位基本要求的通知",
+      "url": "https://www.catticenter.com/ggl/6038",
+      "date": "2026-10-23",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Fri, 23 Oct 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/3d/cf/c13646a212431/page.htm",
+      "title": "关于发布翻译博士、硕士专业学位研究生申请学位基本要求的通知",
+      "url": "http://geti.shisu.edu.cn/3d/cf/c13646a212431/page.htm",
+      "date": "2026-10-23",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Fri, 23 Oct 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/3d/5e/c13646a212318/page.htm",
+      "title": "研究生教育一级学科和专业学位类别下设二级学科和专业领域指导性目录（2026 ）",
+      "url": "http://geti.shisu.edu.cn/3d/5e/c13646a212318/page.htm",
+      "date": "2026-10-19",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Mon, 19 Oct 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/3c/34/c13646a212020/page.htm",
+      "title": "关于举办2026年全国研究生导师培训班（第五期）的通知",
+      "url": "http://geti.shisu.edu.cn/3c/34/c13646a212020/page.htm",
+      "date": "2026-10-10",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Sat, 10 Oct 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/6037",
+      "title": "2026年度翻译专业资格（CATTI）证书各省发放通知汇总",
+      "url": "https://www.catticenter.com/ggl/6037",
+      "date": "2026-10-10",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "证书"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sat, 10 Oct 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/QyQepE4Gt7yrK658gHMPRg",
+      "title": "从“会翻译”到“可发布”：第三期赛前培训文字回顾｜第九届全国机器翻译译后编辑大赛",
+      "url": "https://mp.weixin.qq.com/s/QyQepE4Gt7yrK658gHMPRg",
+      "date": "2026-09-30",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 30 Sep 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/OTA_KmRzQ225fCY2_86b6A",
+      "title": "被翻译，不等于被理解 | 国际翻译日将至：当AI已经会翻译，我们为什么还需要译后编辑？",
+      "url": "https://mp.weixin.qq.com/s/OTA_KmRzQ225fCY2_86b6A",
+      "date": "2026-09-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 11 Sep 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/D4ORBpjp3mtvXLGpFaCiuQ",
+      "title": "直播预告 | 一名AI时代译者需要几种能力？第九届全国机器翻译译后编辑大赛赛前培训给你答案",
+      "url": "https://mp.weixin.qq.com/s/D4ORBpjp3mtvXLGpFaCiuQ",
+      "date": "2026-09-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 11 Sep 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/cE8lc8EcXMnOna_iKWuGhw",
+      "title": "招募令｜为热爱发声，赢志愿者证书与YiCAT会员权益！第九届全国机器翻译译后编辑大赛志愿者活动启动",
+      "url": "https://mp.weixin.qq.com/s/cE8lc8EcXMnOna_iKWuGhw",
+      "date": "2026-09-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "证书",
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 11 Sep 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://mp.weixin.qq.com/s/eLW9rGwcGukLRrNcLsBWsg",
+      "title": "赛前充电！第九届全国机器翻译译后编辑大赛系列培训直播即将开启",
+      "url": "https://mp.weixin.qq.com/s/eLW9rGwcGukLRrNcLsBWsg",
+      "date": "2026-09-04",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 04 Sep 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2026-08/26/content_118663688.html",
+      "title": "第三十八届韩素音国际翻译大赛获奖名单",
+      "url": "http://www.catl.org.cn/2026-08/26/content_118663688.html",
+      "date": "2026-08-26",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 26 Aug 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/6007",
+      "title": "2026年翻译资格考试（境外考区）成绩发布的通知",
+      "url": "https://www.catticenter.com/ggl/6007",
+      "date": "2026-08-24",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "成绩"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 24 Aug 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tmxmall.com/competition/penewsdetail?articleId=9008636048581786590818448",
+      "title": "开始报名 | 第九届全国机器翻译译后编辑大赛",
+      "url": "https://www.tmxmall.com/competition/penewsdetail?articleId=9008636048581786590818448",
+      "date": "2026-08-12",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tmxmall.com",
+      "sub": "全国机器翻译与译后编辑大赛",
+      "tags": [
+        "报名",
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 12 Aug 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5989",
+      "title": "2026年翻译资格考试（境外考区）准考证下载打印通知",
+      "url": "https://www.catticenter.com/ggl/5989",
+      "date": "2026-06-18",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 18 Jun 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5981",
+      "title": "机考模拟作答系统注意事项",
+      "url": "https://www.catticenter.com/ggl/5981",
+      "date": "2026-05-09",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sat, 09 May 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5781",
+      "title": "【机考模拟】笔译入口",
+      "url": "https://www.catticenter.com/ggl/5781",
+      "date": "2026-05-08",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 08 May 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5786",
+      "title": "【机考模拟】口译入口",
+      "url": "https://www.catticenter.com/ggl/5786",
+      "date": "2026-05-08",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 08 May 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2026-05/06/content_43419389.html",
+      "title": "第四届全国翻译技术大赛一号通知",
+      "url": "https://www.tac-online.org.cn/2026-05/06/content_43419389.html",
+      "date": "2026-05-06",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 06 May 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/2a/c4/c13646a207556/page.htm",
+      "title": "全国翻译教指委2026年工作会议暨全国翻译专业学位研究生教育2026年年会（三号通知）",
+      "url": "http://geti.shisu.edu.cn/2a/c4/c13646a207556/page.htm",
+      "date": "2026-04-29",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Wed, 29 Apr 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5976",
+      "title": "CATTI考试报名流程",
+      "url": "https://www.catticenter.com/ggl/5976",
+      "date": "2026-04-21",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "报名"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 21 Apr 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=179",
+      "title": "赛事直通丨第九届“外教社杯”全国高校学生跨文化能力大赛（短视频大赛）全国赛直通通道说明",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=179",
+      "date": "2026-04-03",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 03 Apr 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/27/ca/c13646a206794/page.htm",
+      "title": "2026MTI调剂信息汇总",
+      "url": "http://geti.shisu.edu.cn/27/ca/c13646a206794/page.htm",
+      "date": "2026-04-03",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [
+        "招生调剂"
+      ],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Fri, 03 Apr 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5972",
+      "title": "2026年CATTI考试各省报名公告",
+      "url": "https://www.catticenter.com/ggl/5972",
+      "date": "2026-04-02",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "报名"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 02 Apr 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/24/0a/c13646a205834/page.htm",
+      "title": "全国翻译教指委2026年工作会议暨全国翻译专业学位研究生教育2026年年会（二号通知）",
+      "url": "http://geti.shisu.edu.cn/24/0a/c13646a205834/page.htm",
+      "date": "2026-03-30",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Mon, 30 Mar 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2026-03/26/content_118478999.html",
+      "title": "于涛出席第十四届全国口译大赛人工智能赛道展演活动",
+      "url": "http://www.catl.org.cn/2026-03/26/content_118478999.html",
+      "date": "2026-03-26",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 26 Mar 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2026-03/19/content_118479032.html",
+      "title": "2025年全国口译大赛三号公告",
+      "url": "http://www.catl.org.cn/2026-03/19/content_118479032.html",
+      "date": "2026-03-19",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 19 Mar 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5954",
+      "title": "2025年翻译资格考试（白俄罗斯、俄罗斯考区） 证书领取通知",
+      "url": "https://www.catticenter.com/ggl/5954",
+      "date": "2026-03-17",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "证书"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 17 Mar 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/1f/cf/c13646a204751/page.htm",
+      "title": "关于第八届多语种接力同传赛延期报名的通知",
+      "url": "http://geti.shisu.edu.cn/1f/cf/c13646a204751/page.htm",
+      "date": "2026-03-05",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [
+        "报名",
+        "竞赛"
+      ],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Thu, 05 Mar 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5946",
+      "title": "2026CATTI考试报名及成绩公布时间预告",
+      "url": "https://www.catticenter.com/ggl/5946",
+      "date": "2026-03-04",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "报名",
+        "成绩"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 04 Mar 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5938",
+      "title": "2026年翻译资格考试境外考区报名通知",
+      "url": "https://www.catticenter.com/ggl/5938",
+      "date": "2026-02-28",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "报名"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sat, 28 Feb 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2026-02/15/content_118479009.html",
+      "title": "2025年全国口译大赛二号公告",
+      "url": "http://www.catl.org.cn/2026-02/15/content_118479009.html",
+      "date": "2026-02-15",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sun, 15 Feb 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/1e/6d/c13646a204397/page.htm",
+      "title": "第八届多语种接力同传赛 （一号通知）",
+      "url": "http://geti.shisu.edu.cn/1e/6d/c13646a204397/page.htm",
+      "date": "2026-02-07",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Sat, 07 Feb 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5936",
+      "title": "2026年度CATTI1—3级考试计划发布",
+      "url": "https://www.catticenter.com/ggl/5936",
+      "date": "2026-02-03",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 03 Feb 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5930",
+      "title": "2025年翻译资格考试（白俄罗斯、俄罗斯考区）成绩发布的通知",
+      "url": "https://www.catticenter.com/ggl/5930",
+      "date": "2026-01-20",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "成绩"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 20 Jan 2026 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5920",
+      "title": "技能人员纸质证书停发，还能申领证书吗？",
+      "url": "https://www.catticenter.com/ggl/5920",
+      "date": "2026-01-09",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [
+        "证书"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 09 Jan 2026 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/1a/c1/c13646a203457/page.htm",
+      "title": "第三届MTI教学案例大赛暨首届DTI案例邀请赛通知",
+      "url": "http://geti.shisu.edu.cn/1a/c1/c13646a203457/page.htm",
+      "date": "2025-12-29",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Mon, 29 Dec 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2025-12/17/content_118266704.html",
+      "title": "2025年全国口译大赛一号公告",
+      "url": "http://www.catl.org.cn/2025-12/17/content_118266704.html",
+      "date": "2025-12-17",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 17 Dec 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2025-12/11/content_118266755.html",
+      "title": "见证翻译的力量与温度——第三十七届韩素音国际翻译大赛专题报道",
+      "url": "http://www.catl.org.cn/2025-12/11/content_118266755.html",
+      "date": "2025-12-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 11 Dec 2025 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5882",
+      "title": "2025年翻译资格考试（白俄罗斯、俄罗斯考区） 准考证下载打印通知",
+      "url": "https://www.catticenter.com/ggl/5882",
+      "date": "2025-11-14",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 14 Nov 2025 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.catticenter.com/ggl/5873",
+      "title": "职称怎么评？与职业资格互认吗？",
+      "url": "https://www.catticenter.com/ggl/5873",
+      "date": "2025-11-10",
+      "summary": "",
+      "source_id": "catti",
+      "source": "CATTI 翻译资格",
+      "site": "https://www.catticenter.com",
+      "sub": "CATTI 翻译资格",
+      "tags": [],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 10 Nov 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75533",
+      "title": "【考试通知】关于2026年度高等学校英语专业四、八级考试（TEM）报名工作的通知",
+      "url": "http://tem.fltonline.cn/?p=75533",
+      "date": "2025-11-07",
+      "summary": "2026年度英语专业八级考试（TEM8）定于2026年3月21日（星期六）举行，2026年度英语专业四级考试（TEM4）定于2026年6月14日（星期日）举行。",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "报名",
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Fri, 07 Nov 2025 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2025-10/22/content_43255311.html",
+      "title": "第三十七届韩素音国际翻译大赛获奖名单",
+      "url": "https://www.tac-online.org.cn/2025-10/22/content_43255311.html",
+      "date": "2025-10-22",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 22 Oct 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/0f/bd/c13646a200637/page.htm",
+      "title": "2025 MTI案例教学研讨会暨“第二届MTI教学案例大赛”颁奖典礼1号通知",
+      "url": "http://geti.shisu.edu.cn/0f/bd/c13646a200637/page.htm",
+      "date": "2025-09-29",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Mon, 29 Sep 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/0f/bf/c13646a200639/page.htm",
+      "title": "大赛通知 | 译学家·第三届“中国思想”话语汉英翻译大赛",
+      "url": "http://geti.shisu.edu.cn/0f/bf/c13646a200639/page.htm",
+      "date": "2025-09-26",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Fri, 26 Sep 2025 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2025-06/25/content_43153889.html",
+      "title": "第三届全国翻译技术大赛报名进行中",
+      "url": "https://www.tac-online.org.cn/2025-06/25/content_43153889.html",
+      "date": "2025-06-25",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "报名",
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 25 Jun 2025 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2025-05/22/content_43122751.html",
+      "title": "第三届全国翻译技术大赛一号通知",
+      "url": "https://www.tac-online.org.cn/2025-05/22/content_43122751.html",
+      "date": "2025-05-22",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 22 May 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/fe/e7/c13646a196327/page.htm",
+      "title": "全国翻译教指委2025年工作会议暨全国翻译专业学位研究生教育2025年年会（三号通知）",
+      "url": "http://geti.shisu.edu.cn/fe/e7/c13646a196327/page.htm",
+      "date": "2025-05-16",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Fri, 16 May 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/f8/87/c13646a194695/page.htm",
+      "title": "全国翻译专业学位研究生教育指导委员会2025年工作会议暨全国翻译专业学位研究生教育2025年年会  （二号通知）",
+      "url": "http://geti.shisu.edu.cn/f8/87/c13646a194695/page.htm",
+      "date": "2025-04-03",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Thu, 03 Apr 2025 00:00:00 +0800"
+    },
+    {
+      "id": "http://geti.shisu.edu.cn/f0/4e/c13646a192590/page.htm",
+      "title": "全国翻译专业学位研究生教育指导委员会2025年工作会议暨全国翻译专业学位研究生教育2025年年会 （一号通知）",
+      "url": "http://geti.shisu.edu.cn/f0/4e/c13646a192590/page.htm",
+      "date": "2025-02-27",
+      "summary": "",
+      "source_id": "mti",
+      "source": "MTI 翻译教指委",
+      "site": "http://geti.shisu.edu.cn",
+      "sub": "MTI 翻译教指委",
+      "tags": [],
+      "audience": "研究生",
+      "ug": false,
+      "grad": true,
+      "pubDate_rfc": "Thu, 27 Feb 2025 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=116",
+      "title": "第七届“外教社杯”全国高校学生跨文化能力大赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=116",
+      "date": "2024-12-18",
+      "summary": "坚定文化自信，增进国际理解。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 18 Dec 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-12/09/content_42983379.html",
+      "title": "第三十六届韩素音国际翻译大赛参考译文",
+      "url": "https://www.tac-online.org.cn/2024-12/09/content_42983379.html",
+      "date": "2024-12-09",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 09 Dec 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-11/26/content_42963861.html",
+      "title": "第三十六届韩素音国际翻译大赛获奖名单",
+      "url": "https://www.tac-online.org.cn/2024-11/26/content_42963861.html",
+      "date": "2024-11-26",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 26 Nov 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://download.china.cn/ch/fit/RussianToChinese.pdf",
+      "title": "第36届韩素音国际翻译大赛-俄译汉参考译文",
+      "url": "http://download.china.cn/ch/fit/RussianToChinese.pdf",
+      "date": "2024-11-26",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 26 Nov 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2024-11/24/content_117566090.html",
+      "title": "第三十六届韩素音国际翻译大赛颁奖典礼在京举行",
+      "url": "http://www.catl.org.cn/2024-11/24/content_117566090.html",
+      "date": "2024-11-24",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sun, 24 Nov 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75524",
+      "title": "【考试通知】关于2025年度高等学校英语专业四、八级考试（TEM）报名工作的通知",
+      "url": "http://tem.fltonline.cn/?p=75524",
+      "date": "2024-11-15",
+      "summary": "2025年度英语专业八级考试（TEM8）定于2025年3月29日（星期六）举行，2025年度英语专业四级考试（TEM4）定于2025年6月15日（星期日）举行。",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "报名",
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Fri, 15 Nov 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-11/14/content_42963858.html",
+      "title": "第36届韩素音国际翻译大赛-英译汉参考译文",
+      "url": "https://www.tac-online.org.cn/2024-11/14/content_42963858.html",
+      "date": "2024-11-14",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 14 Nov 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-11/14/content_42963857.html",
+      "title": "第36届韩素音国际翻译大赛-汉译英参考译文",
+      "url": "https://www.tac-online.org.cn/2024-11/14/content_42963857.html",
+      "date": "2024-11-14",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 14 Nov 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-09/29/content_42930366.html",
+      "title": "全国口译大赛“永旺杯”第十七届多语种全国口译大赛公告III",
+      "url": "https://www.tac-online.org.cn/2024-09/29/content_42930366.html",
+      "date": "2024-09-29",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sun, 29 Sep 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-09/20/content_42930365.html",
+      "title": "全国口译大赛“永旺杯”第十七届多语种全国口译大赛公告Ⅱ",
+      "url": "https://www.tac-online.org.cn/2024-09/20/content_42930365.html",
+      "date": "2024-09-20",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 20 Sep 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-09/09/content_42943010.html",
+      "title": "一号通知 | 第二届全国翻译技术大赛颁奖典礼暨国际传播与翻译技术素养提升百校行特别活动",
+      "url": "https://www.tac-online.org.cn/2024-09/09/content_42943010.html",
+      "date": "2024-09-09",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 09 Sep 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=120",
+      "title": "夏令营丨“在跨文化旅途上认知世界和未来” — “外教社杯”2024年全国优秀大学生跨文化夏令营圆满落幕",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=120",
+      "date": "2024-08-30",
+      "summary": "本次活动以“在跨文化旅途上认知世界和未来”为主题，汇聚了第六届“外教社杯”全国高校学生跨文化能力大赛全国赛获奖的近60名优秀选手，通过开展一系列精心设计、丰富多彩的文化活动",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 30 Aug 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-06/25/content_42922589.html",
+      "title": "全国口译大赛 “永旺杯”第十七届多语种全国口译大赛公告Ⅰ",
+      "url": "https://www.tac-online.org.cn/2024-06/25/content_42922589.html",
+      "date": "2024-06-25",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 25 Jun 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2024-06/06/content_117239559.html",
+      "title": "第三十六届韩素音国际翻译大赛即将进入评审阶段",
+      "url": "http://www.catl.org.cn/2024-06/06/content_117239559.html",
+      "date": "2024-06-06",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 06 Jun 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-05/22/content_42922620.html",
+      "title": "第二届全国翻译技术大赛，就等你来！",
+      "url": "https://www.tac-online.org.cn/2024-05/22/content_42922620.html",
+      "date": "2024-05-22",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 22 May 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-04/12/content_42923894.html",
+      "title": "【活动通知】第二届全国翻译技术大赛系列培训即将开启",
+      "url": "https://www.tac-online.org.cn/2024-04/12/content_42923894.html",
+      "date": "2024-04-12",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 12 Apr 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2024-03/28/content_117089671.html",
+      "title": "第十三届全国口译大赛（英语）一号公告",
+      "url": "http://www.catl.org.cn/2024-03/28/content_117089671.html",
+      "date": "2024-03-28",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 28 Mar 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-01/15/content_42933345.html",
+      "title": "第三十六届韩素音国际翻译大赛竞赛规则",
+      "url": "https://www.tac-online.org.cn/2024-01/15/content_42933345.html",
+      "date": "2024-01-15",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 15 Jan 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2024-01/15/content_42933350.html",
+      "title": "第三十六届韩素音国际翻译大赛竞赛原文",
+      "url": "https://www.tac-online.org.cn/2024-01/15/content_42933350.html",
+      "date": "2024-01-15",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 15 Jan 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2024-01/15/content_116940912.html",
+      "title": "第三十六届韩素音国际翻译大赛开始报名",
+      "url": "http://www.catl.org.cn/2024-01/15/content_116940912.html",
+      "date": "2024-01-15",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "报名",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 15 Jan 2024 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2024-01/12/content_116936710.html",
+      "title": "第三十六届韩素音国际翻译大赛报名进行中",
+      "url": "http://www.catl.org.cn/2024-01/12/content_116936710.html",
+      "date": "2024-01-12",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "报名",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 12 Jan 2024 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=79",
+      "title": "第六届“外教社杯”全国高校学生跨文化能力大赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=79",
+      "date": "2023-12-05",
+      "summary": "第六届“外教社杯”全国高校学生跨文化能力大赛在湖南长沙举办。52支中国学生队伍和20支国际学生队伍从全国23个省市的741所高校中脱颖而出，晋级全国决赛。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 05 Dec 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2023-11/26/content_116840573.html",
+      "title": "新时代对外话语创新高峰论坛暨第三十五届韩素音国际翻译大赛颁奖典礼在北京举行",
+      "url": "http://www.catl.org.cn/2023-11/26/content_116840573.html",
+      "date": "2023-11-26",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sun, 26 Nov 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-11/14/content_42933338.html",
+      "title": "第三十五届韩素音国际翻译大赛参考译文",
+      "url": "https://www.tac-online.org.cn/2023-11/14/content_42933338.html",
+      "date": "2023-11-14",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 14 Nov 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75517",
+      "title": "【考试通知】关于2024年度高等学校英语专业四、八级考试（TEM）报名工作的通知",
+      "url": "http://tem.fltonline.cn/?p=75517",
+      "date": "2023-11-13",
+      "summary": "2024年度英语专业八级考试（TEM8）定于2024年4月13日（星期六）举行，2024年度英语专业四级考试（TEM4）定于2024年6月16日（星期日）举行。本次TEM报名对象包括符合2024年TEM报考资格的考生以及2022年已备案延考至2024年的考生。",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "报名",
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Mon, 13 Nov 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-10/24/content_42923062.html",
+      "title": "“永旺杯”第十六届多语种全国口译大赛圆满落幕",
+      "url": "https://www.tac-online.org.cn/2023-10/24/content_42923062.html",
+      "date": "2023-10-24",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 24 Oct 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2023-10/20/content_116763262.html",
+      "title": "第三十五届韩素音国际翻译大赛获奖名单",
+      "url": "http://www.catl.org.cn/2023-10/20/content_116763262.html",
+      "date": "2023-10-20",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 20 Oct 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-10/17/content_42933336.html",
+      "title": "第三十五届韩素音国际翻译大赛获奖名单",
+      "url": "https://www.tac-online.org.cn/2023-10/17/content_42933336.html",
+      "date": "2023-10-17",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 17 Oct 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-09/28/content_42925130.html",
+      "title": "全国口译大赛“永旺杯”第十六届多语种全国口译大赛公告III",
+      "url": "https://www.tac-online.org.cn/2023-09/28/content_42925130.html",
+      "date": "2023-09-28",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 28 Sep 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-09/19/content_42925139.html",
+      "title": "全国口译大赛“永旺杯”第十六届多语种全国口译大赛公告Ⅱ",
+      "url": "https://www.tac-online.org.cn/2023-09/19/content_42925139.html",
+      "date": "2023-09-19",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 19 Sep 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-09/01/content_42923487.html",
+      "title": "2023全国翻译技术大赛获奖名单",
+      "url": "https://www.tac-online.org.cn/2023-09/01/content_42923487.html",
+      "date": "2023-09-01",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 01 Sep 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-09/01/content_42923506.html",
+      "title": "2023全国翻译技术大赛圆满落幕",
+      "url": "https://www.tac-online.org.cn/2023-09/01/content_42923506.html",
+      "date": "2023-09-01",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 01 Sep 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-08/31/content_42923584.html",
+      "title": "即将举办丨2023全国翻译技术大赛颁奖典礼暨数字人文时代翻译实践与教育模式创新研讨会",
+      "url": "https://www.tac-online.org.cn/2023-08/31/content_42923584.html",
+      "date": "2023-08-31",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 31 Aug 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-08/11/content_42923826.html",
+      "title": "首届全国翻译技术大赛颁奖典礼暨数字人文时代翻译实践与教育模式创新研讨会一号通知",
+      "url": "https://www.tac-online.org.cn/2023-08/11/content_42923826.html",
+      "date": "2023-08-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 11 Aug 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-07/06/content_42927498.html",
+      "title": "首届全国翻译技术大赛决赛培训通知",
+      "url": "https://www.tac-online.org.cn/2023-07/06/content_42927498.html",
+      "date": "2023-07-06",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 06 Jul 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-06/20/content_42927504.html",
+      "title": "全国口译大赛 “永旺杯”第十六届多语种全国口译大赛一号公告",
+      "url": "https://www.tac-online.org.cn/2023-06/20/content_42927504.html",
+      "date": "2023-06-20",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 20 Jun 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2023-06/09/content_87610581.html",
+      "title": "第三十五届韩素音国际翻译大赛即将进入评审阶段",
+      "url": "http://www.catl.org.cn/2023-06/09/content_87610581.html",
+      "date": "2023-06-09",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 09 Jun 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-06/08/content_42933333.html",
+      "title": "第三十五届韩素音国际翻译大赛即将进入评审阶段",
+      "url": "https://www.tac-online.org.cn/2023-06/08/content_42933333.html",
+      "date": "2023-06-08",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 08 Jun 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-06/05/content_42924383.html",
+      "title": "首届全国翻译技术大赛初赛平台规则及注意事项",
+      "url": "https://www.tac-online.org.cn/2023-06/05/content_42924383.html",
+      "date": "2023-06-05",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 05 Jun 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://www.catl.org.cn/2023-05/26/content_85632893.html",
+      "title": "第三十五届韩素音国际翻译大赛报名和提交译文即将截止",
+      "url": "http://www.catl.org.cn/2023-05/26/content_85632893.html",
+      "date": "2023-05-26",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "http://www.catl.org.cn",
+      "sub": "中国翻译研究院",
+      "tags": [
+        "报名",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 26 May 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-05/24/content_42933330.html",
+      "title": "第三十五届韩素音国际翻译大赛报名和提交译文即将截止",
+      "url": "https://www.tac-online.org.cn/2023-05/24/content_42933330.html",
+      "date": "2023-05-24",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "报名",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 24 May 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-04/28/content_42924768.html",
+      "title": "第十二届全国口译大赛（英语）一号公告",
+      "url": "https://www.tac-online.org.cn/2023-04/28/content_42924768.html",
+      "date": "2023-04-28",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 28 Apr 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-04/08/content_42925020.html",
+      "title": "“首届全国翻译技术大赛”正式启动",
+      "url": "https://www.tac-online.org.cn/2023-04/08/content_42925020.html",
+      "date": "2023-04-08",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sat, 08 Apr 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-04/08/content_42927516.html",
+      "title": "“首届全国翻译技术大赛”一号通知",
+      "url": "https://www.tac-online.org.cn/2023-04/08/content_42927516.html",
+      "date": "2023-04-08",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国翻译技术大赛",
+      "tags": [
+        "翻译技术",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Sat, 08 Apr 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-04/06/content_42933329.html",
+      "title": "葡译汉竞赛原文更正说明",
+      "url": "https://www.tac-online.org.cn/2023-04/06/content_42933329.html",
+      "date": "2023-04-06",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 06 Apr 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-04/06/content_42933327.html",
+      "title": "朝译汉竞赛原文更正说明",
+      "url": "https://www.tac-online.org.cn/2023-04/06/content_42933327.html",
+      "date": "2023-04-06",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 06 Apr 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=69",
+      "title": "第五届“外教社杯”全国高校学生跨文化能力大赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=69",
+      "date": "2023-02-28",
+      "summary": "2月26日，第五届“外教社杯”全国高校学生跨文化能力大赛全国总决赛在上海圆满落幕。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 28 Feb 2023 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75506",
+      "title": "【考试通知】关于2023年度高等学校英语专业四、八级考试（TEM）报名工作的通知",
+      "url": "http://tem.fltonline.cn/?p=75506",
+      "date": "2023-02-15",
+      "summary": "2023年度英语专业八级考试（TEM8）定于2023年4月22日（周六）举行，2023年度英语专业四级考试（TEM4）定于2023年6月18日（周日）举行。",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "报名",
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Wed, 15 Feb 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-01/31/content_42933323.html",
+      "title": "英译汉竞赛原文更正说明",
+      "url": "https://www.tac-online.org.cn/2023-01/31/content_42933323.html",
+      "date": "2023-01-31",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 31 Jan 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-01/18/content_42933320.html",
+      "title": "英译汉竞赛原文更正说明",
+      "url": "https://www.tac-online.org.cn/2023-01/18/content_42933320.html",
+      "date": "2023-01-18",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 18 Jan 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-01/11/content_42933312.html",
+      "title": "第三十五届韩素音国际翻译大赛竞赛规则",
+      "url": "https://www.tac-online.org.cn/2023-01/11/content_42933312.html",
+      "date": "2023-01-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 11 Jan 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2023-01/11/content_42933314.html",
+      "title": "第三十五届韩素音国际翻译大赛竞赛原文",
+      "url": "https://www.tac-online.org.cn/2023-01/11/content_42933314.html",
+      "date": "2023-01-11",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 11 Jan 2023 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=51",
+      "title": "第五届“外教社杯”全国高校学生跨文化能力大赛辽宁赛区决赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=51",
+      "date": "2022-12-28",
+      "summary": "2022年12月3日，第五届“外教社杯”全国高校学生跨文化能力大赛（辽宁赛区）暨2022年辽宁省高校学生跨文化能力大赛决赛在线成功举行。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 28 Dec 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=55",
+      "title": "第五届“外教社杯”全国高校学生跨文化能力大赛天津赛区复赛决赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=55",
+      "date": "2022-12-27",
+      "summary": "2022年12月3日，第五届“外教社杯”全国高校学生跨文化能力大赛天津赛区复赛决赛，全程采用“云大赛”方式成功举办。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 27 Dec 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=56",
+      "title": "首届“外教社杯”四川省高校学生跨文化能力大赛暨第五届“外教社杯”全国高校学生跨文化能力大赛（四川赛区）决赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=56",
+      "date": "2022-12-26",
+      "summary": "2022年12月3日首届“外教社杯”四川高校学生跨文化能力大赛暨第五届“外教社杯”全国高校学生跨文化能力大赛（四川赛区）决赛成功举办。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Mon, 26 Dec 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=57",
+      "title": "2022年安徽省大学生跨文化能力大赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=57",
+      "date": "2022-12-21",
+      "summary": "2022年安徽省大学生跨文化能力大赛决赛于12月3至4日在线成功举办。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 21 Dec 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=58",
+      "title": "第五届“外教社杯”全国高校学生跨文化能力大赛广东赛区决赛成功举办",
+      "url": "https://ict.sflep.com/index.php?m=content&c=index&a=show&catid=15&id=58",
+      "date": "2022-12-16",
+      "summary": "第五届“外教社杯”全国高校学生跨文化能力大赛广东赛区决赛暨颁奖典礼于2022年12月4日成功举办。",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://ict.sflep.com",
+      "sub": "外教社杯跨文化能力大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 16 Dec 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2022-11/16/content_42933311.html",
+      "title": "第三十四届韩素音国际翻译大赛获奖名单揭晓",
+      "url": "https://www.tac-online.org.cn/2022-11/16/content_42933311.html",
+      "date": "2022-11-16",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 16 Nov 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2022-11/16/content_42933310.html",
+      "title": "第三十四届韩素音国际翻译大赛参考译文",
+      "url": "https://www.tac-online.org.cn/2022-11/16/content_42933310.html",
+      "date": "2022-11-16",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 16 Nov 2022 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75477",
+      "title": "【考试通知】关于公布2022年全国高等学校英语专业四、八级考试（TEM）延考日期的通知",
+      "url": "http://tem.fltonline.cn/?p=75477",
+      "date": "2022-10-08",
+      "summary": "经研究并报上级教育主管部门批准同意，2022年全国高等学校英语专业四级考试（TEM4）于2022年10月30日（星期日）举行。",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Sat, 08 Oct 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2022-09/09/content_42927559.html",
+      "title": "全国口译大赛“永旺杯”第十五届多语种全国口译大赛公告Ⅱ",
+      "url": "https://www.tac-online.org.cn/2022-09/09/content_42927559.html",
+      "date": "2022-09-09",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "全国口译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "本硕",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Fri, 09 Sep 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2022-05/12/content_42933306.html",
+      "title": "第三十四届韩素音国际翻译大赛报名和提交译文即将截止",
+      "url": "https://www.tac-online.org.cn/2022-05/12/content_42933306.html",
+      "date": "2022-05-12",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "报名",
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Thu, 12 May 2022 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75474",
+      "title": "【延期通知】关于2022年全国高等学校英语专业四级考试（TEM4）延期举行的通知",
+      "url": "http://tem.fltonline.cn/?p=75474",
+      "date": "2022-05-09",
+      "summary": "根据近期全国疫情防控形势，原定于2022年6月18日举行的全国高等学校英语专业四级考试（TEM4）延期举行，具体考试时间及安排将另行通知。",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Mon, 09 May 2022 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75468",
+      "title": "【延期通知】关于2022年全国高等学校英语专业八级考试（TEM8）延期举行的通知",
+      "url": "http://tem.fltonline.cn/?p=75468",
+      "date": "2022-04-23",
+      "summary": "根据近期全国疫情防控形势，原定于2022年5月28日举行的全国高等学校英语专业八级考试（TEM8），将延期至2022年下半年举行，具体日期请关注官网（http://tem.fltonline.cn）后续公告...",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Sat, 23 Apr 2022 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75447",
+      "title": "【延期通知】关于2022年全国高等学校英语专业八级考试（TEM8）时间调整的通知",
+      "url": "http://tem.fltonline.cn/?p=75447",
+      "date": "2022-03-19",
+      "summary": "为贯彻落实国家关于从严抓好新冠肺炎疫情防控工作的部署，保障广大考生、考试工作人员的身体健康和生命安全，原定于2022年4月23日举行的全国高等学校英语专业八级考试（TEM8）延期至2022年5月28日...",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "考试时间"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Sat, 19 Mar 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2022-01/12/content_42933302.html",
+      "title": "第三十四届韩素音国际翻译大赛竞赛规则",
+      "url": "https://www.tac-online.org.cn/2022-01/12/content_42933302.html",
+      "date": "2022-01-12",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 12 Jan 2022 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2022-01/12/content_42933304.html",
+      "title": "第三十四届韩素音国际翻译大赛竞赛原文",
+      "url": "https://www.tac-online.org.cn/2022-01/12/content_42933304.html",
+      "date": "2022-01-12",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Wed, 12 Jan 2022 00:00:00 +0800"
+    },
+    {
+      "id": "http://tem.fltonline.cn/?p=75445",
+      "title": "【考试通知】关于2022年英语专业四、八级考试（TEM）报名工作的提示",
+      "url": "http://tem.fltonline.cn/?p=75445",
+      "date": "2021-11-30",
+      "summary": "2022年英语专业四、八级考试（TEM）报名工作已正式启动，请符合2022年报考资格的英语专业考生及时至本人所在的院校考点报名，以免漏报。同时，为确保本次报名工作的有序开展，如考生在报名过程中遇到任何问题请咨询...",
+      "source_id": "tem",
+      "source": "TEM 专四专八",
+      "site": "http://tem.fltonline.cn",
+      "sub": "TEM 专四专八",
+      "tags": [
+        "报名"
+      ],
+      "audience": "本科",
+      "ug": true,
+      "grad": false,
+      "pubDate_rfc": "Tue, 30 Nov 2021 00:00:00 +0800"
+    },
+    {
+      "id": "https://www.tac-online.org.cn/2021-11/09/content_42933294.html",
+      "title": "三十三届韩素音国际翻译大赛参考译文",
+      "url": "https://www.tac-online.org.cn/2021-11/09/content_42933294.html",
+      "date": "2021-11-09",
+      "summary": "",
+      "source_id": "race",
+      "source": "学科竞赛",
+      "site": "https://www.tac-online.org.cn",
+      "sub": "韩素音国际翻译大赛",
+      "tags": [
+        "竞赛"
+      ],
+      "audience": "不限学历",
+      "ug": true,
+      "grad": true,
+      "pubDate_rfc": "Tue, 09 Nov 2021 00:00:00 +0800"
+    }
+  ]
+}
