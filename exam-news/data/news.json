@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 09:35:53 +08:00",
+  "generated_at": "2026-12-27 09:32:44 +08:00",
   "sources": [
     {
       "id": "tem",
@@ -220,8 +220,8 @@
     {
       "id": "race",
       "name": "学科竞赛",
-      "ok": true,
-      "count": 100
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
     }
   ],
   "total": 141,
